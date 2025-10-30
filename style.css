@@ -1,0 +1,58 @@
+/* Apply Google Font globally */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f0f8ff;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* Header styling */
+header {
+  background-color: #007acc;
+  color: white;
+  padding: 20px 0;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 36px;
+}
+
+/* Navigation links */
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+/* Hover effect */
+nav a:hover {
+  color: #ffcc00;
+}
+
+/* Section content */
+main {
+  padding: 40px 20px;
+}
+
+h2 {
+  color: #2c3e50;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* Footer styling */
+footer {
+  background-color: #007acc;
+  color: white;
+  padding: 15px 0;
+  margin-top: 40px;
+  font-size: 14px;
+}
